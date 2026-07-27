@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snip — URL Shortener</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔗 Snip</h1>
+      <p class="subtitle">Turn long links into short, shareable ones.</p>
+    </header>
+
+    <form id="shorten-form">
+      <input
+        type="url"
+        id="url-input"
+        placeholder="Paste your long URL here..."
+        required
+      />
+      <input
+        type="text"
+        id="custom-input"
+        placeholder="Custom code (optional)"
+      />
+      <button type="submit">Shorten</button>
+    </form>
+
+    <div id="error-msg" class="error hidden"></div>
+
+    <div id="result" class="result hidden">
+      <span id="result-link"></span>
+      <button id="copy-btn">Copy</button>
+    </div>
+
+    <section class="links-section">
+      <h2>Your links</h2>
+      <table id="links-table">
+        <thead>
+          <tr>
+            <th>Short Link</th>
+            <th>Original URL</th>
+            <th>Clicks</th>
+            <th>Created</th>
+          </tr>
+        </thead>
+        <tbody id="links-body"></tbody>
+      </table>
+      <p id="empty-state" class="hidden">No links yet — shorten one above!</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
